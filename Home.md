@@ -12,7 +12,7 @@ Two options:
 ### Installation via `apt`
 
 * melodic and older: `sudo apt install ros-melodic-multimaster-fkie` 
-* noetic and newer: `sudo apt install ros-noetic-fkie-multimaster`
+* noetic and newer: `sudo apt install ros-noetic-fkie-multimaster` (Note: Currently broken, issue [here](https://github.com/fkie/multimaster_fkie/issues/144))
 
 ### Installation from source
 
